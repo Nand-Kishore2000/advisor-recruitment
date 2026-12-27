@@ -258,7 +258,7 @@ export default function RecruitmentForm() {
         {errors.consent && <small id="consent-error" className="consent-error" role="alert">{errors.consent}</small>}
 
         <button className="submit-button" type="submit" disabled={submitting}>
-          {submitting ? <><span className="spinner" /> Sending...</> : 'Send Enquiry'}
+          {submitting ? <><span className="spinner" /> Sending...</> : 'Apply Now'}
         </button>
         <p className="privacy-note">Your information will be used for recruitment-related communication.</p>
       </form>
